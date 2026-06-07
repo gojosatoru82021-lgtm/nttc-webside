@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTTC Department</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>NTTC Department</h2>
+    </div>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">NTTC</div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="#contents">Contents</a></li>
+                <li><a href="#announcements">Announcements</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 id="typing-text"></h1>
+            <p>Learn • Explore • Build Your Future</p>
+            <div class="hero-buttons">
+                <a href="#contents" class="btn">Explore More</a>
+                <a href="#about" class="btn-outline">Learn About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Students</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="25">0</h2>
+            <p>Teachers</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="15">0</h2>
+            <p>Courses</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="10">0</h2>
+            <p>Years</p>
+        </div>
+    </section>
+
+    <section class="teachers hidden" id="teachers">
+        <div class="section-title">
+            <h2>Our Teachers</h2>
+            <p>Meet Our Professional Team</p>
+        </div>
+        <div class="teacher-container">
+            <div class="teacher-card">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+                <h3>John Smith</h3>
+                <span>Head Of Department</span>
+            </div>
+            <div class="teacher-card">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                <h3>Sarah Johnson</h3>
+                <span>Senior Lecturer</span>
+            </div>
+            <div class="teacher-card">
+                <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Michael Brown">
+                <h3>Michael Brown</h3>
+                <span>Lecturer</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contents hidden" id="contents">
+        <div class="section-title">
+            <h2>Learning Contents</h2>
+            <p>Resources For Students</p>
+        </div>
+        <div class="content-grid">
+            <div class="content-card">
+                <i class="fa-solid fa-book"></i>
+                <h3>Lecture Notes</h3>
+                <p>Download learning materials.</p>
+                <button type="button">View</button>
+            </div>
+            <div class="content-card">
+                <i class="fa-solid fa-file-lines"></i>
+                <h3>Assignments</h3>
+                <p>Weekly assignments and tasks.</p>
+                <button type="button">View</button>
+            </div>
+            <div class="content-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Exam Papers</h3>
+                <p>Previous examination papers.</p>
+                <button type="button">View</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="announcements hidden" id="announcements">
+        <div class="section-title">
+            <h2>Announcements</h2>
+            <p>Latest Department News</p>
+        </div>
+        <div class="announcement-container">
+            <div class="announcement-card">
+                <span class="date">06 Jun 2026</span>
+                <h3>Mid-Term Examination</h3>
+                <p>Mid-term exams will begin next month.</p>
+            </div>
+            <div class="announcement-card">
+                <span class="date">15 Jun 2026</span>
+                <h3>Science Fair</h3>
+                <p>Students are invited to participate.</p>
+            </div>
+            <div class="announcement-card">
+                <span class="date">20 Jun 2026</span>
+                <h3>Department Meeting</h3>
+                <p>Meeting for all students and teachers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about hidden" id="about">
+        <div class="section-title">
+            <h2>About Department</h2>
+        </div>
+        <div class="about-box">
+            <h3>Who We Are</h3>
+            <p>Our department is committed to providing quality education and practical skills.</p>
+            <h3>Vision</h3>
+            <p>To become a leading educational department recognized for excellence.</p>
+            <h3>Mission</h3>
+            <p>Empowering students through innovation and lifelong learning.</p>
+        </div>
+    </section>
+
+    <section class="contact hidden" id="contact">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+        </div>
+        <div class="contact-box">
+            <p>Email : info@nttc.edu</p>
+            <p>Phone : +95 9 123 456 789</p>
+            <p>Location : Myanmar</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>NTTC Department</h3>
+            <p>© 2026 All Rights Reserved</p>
+            <div class="socials">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-telegram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </footer>
+
+    <button id="topBtn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
