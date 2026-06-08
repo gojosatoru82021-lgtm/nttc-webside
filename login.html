@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Login - NTTC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-card {
+            background: var(--card);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .login-card h2 { margin-bottom: 25px; color: var(--primary); }
+        .input-group { margin-bottom: 20px; text-align: left; }
+        .input-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .input-group input {
+            width: 100%;
+            padding: 12px 20px;
+            border-radius: 999px;
+            border: 1px solid var(--text-light);
+            background: transparent;
+            color: var(--text);
+            outline: none;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 999px;
+            background: var(--primary);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 16px;
+            transition: .3s;
+        }
+        .login-btn:hover { background: var(--primary-hover); }
+        .error-msg { color: #ef4444; font-size: 14px; margin-top: 15px; display: none; }
+    </style>
+</head>
+<body>
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h2>Teacher Login</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="teacherCode">Teacher Code</label>
+                    <input type="text" id="teacherCode" placeholder="E.g., T001" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="login-btn">Sign In</button>
+                <p class="error-msg" id="errorMsg">Invalid Code or Password!</p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // ဆရာမတွေရဲ့ Code နဲ့ Password ကို သတ်မှတ်ထား
+        const teacherDatabase = {
+            "T001": { password: "123456", name: "Tr Tim", timetable: "Monday (9:00 AM - 11:00 AM) - Web Dev" },
+            "T002": { password: "sa003", name: "Sarah Johnson", timetable: "Tuesday (1:00 PM - 3:00 PM) - Python" },
+            "T003": { password: "mk441", name: "Michael Brown", timetable: "Wednesday (10:00 AM - 12:00 PM) - UI/UX" }
+        };
+
+        document.getElementById("loginForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const code = document.getElementById("teacherCode").value.trim();
+            const pass = document.getElementById("password").value;
+            const errorMsg = document.getElementById("errorMsg");
+
+            if (teacherDatabase[code] && teacherDatabase[code].password === pass) {
+                sessionStorage.setItem("isLoggedIn", "true");
+                sessionStorage.setItem("teacherName", teacherDatabase[code].name);
+                sessionStorage.setItem("timetable", teacherDatabase[code].timetable);
+                window.location.href = "dashboard.html";
+            } else {
+                errorMsg.style.display = "block";
+            }
+        });
+    </script>
+</body>
+</html>
